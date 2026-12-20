@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7c1d1d,100:0d1117&height=220&section=header&text=SYED%20RIMAAN%20A&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%26%20Design%20Engineer&descAlignY=58&descSize=18" width="100%" alt="Syed Rimaan A"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7c1d1d,100:0d1117&height=220&section=header&text=SYED%20RIMAAN%20A&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20and%20Design%20Engineer&descAlignY=58&descSize=18" width="100%" alt="Syed Rimaan A"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF3B30&center=true&vCenter=true&width=720&lines=Hi+there!+I'm+Syed+Rimaan+A;Software+Engineer+%7C+UI%2FUX+Designer;Building+with+Python%2C+ML%2C+IoT+%26+Design;Driven+by+curiosity.+Building+for+impact." alt="Typing SVG"/></a>
 
