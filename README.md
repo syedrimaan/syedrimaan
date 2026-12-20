@@ -220,7 +220,7 @@ Zombie survival game with **3D environments, character mechanics, gameplay syste
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=syedrimaan&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph"/>
+<img src="https://ghchart.rshah.org/7C3AED/syedrimaan" width="100%" alt="Contribution graph"/>
 
 </div>
 
