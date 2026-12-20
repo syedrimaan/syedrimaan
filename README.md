@@ -17,7 +17,7 @@
 <img src="https://img.shields.io/badge/Chennai%2C%20Tamil%20Nadu-India-FF6B35?style=for-the-badge" alt="Location"/>
 <img src="https://img.shields.io/badge/B.E.%20CSE%20and%20Design-Class%20of%202027-7C3AED?style=for-the-badge" alt="Education"/>
 <img src="https://img.shields.io/badge/Open%20to-Software%20and%20UI%2FUX%20Roles-00B894?style=for-the-badge" alt="Open to work"/>
-<img src="https://img.shields.io/badge/Research-ICECONF%202026-FFD166?style=for-the-badge&labelColor=333333" alt="Research"/>
+ 
 
 <br/><br/>
 
@@ -43,7 +43,7 @@
 
 🎓 **B.E. Computer Science & Design Engineering** student at **Rajalakshmi Engineering College, Anna University (2027)**, based in **Chennai, Tamil Nadu**.
 
-- 🔥 Research paper on **AI fire detection accepted at ICECONF 2026**
+ 
 - 🎨 **UI/UX Designer Intern** at **Karls Solution, Chennai (2025)** — built responsive web interfaces and reusable Figma component libraries, mapped user flows, and ran prototype testing
 - 🤖 Skilled in **Python, Machine Learning, Computer Vision, IoT, Figma, HTML/CSS, MySQL, and Unreal Engine 5**
 - 🌱 Currently exploring **Deep Learning, Smart Systems, and Design Engineering**
@@ -139,7 +139,7 @@ Detects **fire and smoke from CCTV video in real time** using image processing a
 
 ✅ Emergency alerts · Incident logging · Monitoring dashboard
 
-🏆 **Research paper accepted at ICECONF 2026**
+ 
 
 </td>
 <td width="50%" valign="top">
@@ -194,7 +194,7 @@ Zombie survival game with **3D environments, character mechanics, gameplay syste
 
 ## 🎯 2026 Goals
 
-- [x] 🏆 Get a research paper accepted — **ICECONF 2026** ✅
+ 
 - [x] 🎨 Complete a UI/UX design internship ✅
 - [ ] 🤖 Build and publish more AI/ML projects on GitHub
 - [ ] 💼 Land an entry-level Software Engineer / UI/UX Designer role
