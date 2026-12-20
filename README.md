@@ -23,7 +23,7 @@
 
 <a href="mailto:syedrimaan@gmail.com"><img src="https://img.shields.io/badge/Gmail-syedrimaan%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/syedrimaan"><img src="https://img.shields.io/badge/GitHub-syedrimaan-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://syedrimaan.github.io"><img src="https://img.shields.io/badge/Portfolio-syedrimaan.github.io-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://syedrimaan.github.io/my-portfolio/"><img src="https://img.shields.io/badge/Portfolio-syedrimaan.github.io-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 
 <br/><br/>
 
@@ -186,7 +186,7 @@ Zombie survival game with **3D environments, character mechanics, gameplay syste
 <div align="center">
 
 ### 🌐 My Portfolio Website
-**[syedrimaan.github.io](https://syedrimaan.github.io)** · [View Source Code](https://github.com/syedrimaan/syedrimaan.github.io)
+**[syedrimaan.github.io/my-portfolio](https://syedrimaan.github.io/my-portfolio/)** · [View Source Code](https://github.com/syedrimaan/syedrimaan.github.io)
 
 </div>
 
@@ -251,7 +251,7 @@ Zombie survival game with **3D environments, character mechanics, gameplay syste
 💬 Ask me about **Python, ML, IoT, Figma, or Unreal Engine** — I love talking tech and design!
 
 <a href="mailto:syedrimaan@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-syedrimaan%40gmail.com-D14836?style=for-the-badge" alt="Email me"/></a>
-<a href="https://syedrimaan.github.io"><img src="https://img.shields.io/badge/Visit%20Portfolio-00D4FF?style=for-the-badge" alt="Portfolio"/></a>
+<a href="https://syedrimaan.github.io/my-portfolio/"><img src="https://img.shields.io/badge/Visit%20Portfolio-00D4FF?style=for-the-badge" alt="Portfolio"/></a>
 
 <br/><br/>
 
