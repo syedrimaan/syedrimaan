@@ -2,6 +2,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=240&section=header&text=SYED%20RIMAAN%20A&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%7C%20UI%2FUX%20Designer%20%7C%20ML%20and%20IoT%20Builder&descAlignY=57&descSize=17&animation=fadeIn" width="100%" alt="Syed Rimaan A"/>
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/syedrimaan/syedrimaan/main/profile-photo.png" width="220" alt="Syed Rimaan A"/>
+<br/>
+<img src="https://img.shields.io/badge/SYED%20RIMAAN%20A-Software%20Engineer%20%7C%20UI%2FUX%20Designer-7C3AED?style=for-the-badge" alt="Syed Rimaan A"/>
+</div>
+
+<br/>
+
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=780&lines=Hi+there!+I'm+Syed+Rimaan+A;I+build+smart+software+with+Python+and+ML;I+design+beautiful+interfaces+in+Figma;I+connect+the+real+world+with+IoT;Driven+by+curiosity.+Building+for+impact." alt="Typing SVG"/></a>
 
 <br/>
@@ -27,6 +35,8 @@
 
 ---
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=8&section=header" width="100%" alt=""/>
+
 ## 🌈 About Me
 
 > **I turn ideas into real products** — from an AI that watches CCTV for fire, to an IoT system that keeps batteries healthy, to games built in Unreal Engine 5.
@@ -41,6 +51,8 @@
 - ⚡ Fun fact: I design it in Figma, code it in Python, and sometimes build it in 3D too 🎮
 
 ---
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=11,20,24&height=8&section=header" width="100%" alt=""/>
 
 ## 💡 What I Do
 
@@ -70,6 +82,8 @@
 </table>
 
 ---
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=20,24,6&height=8&section=header" width="100%" alt=""/>
 
 ## 🛠️ Tech Stack
 
@@ -107,6 +121,8 @@
 | **Soft Skills** | Team Collaboration · Problem Solving · Communication · Adaptability · Leadership |
 
 ---
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=24,6,11&height=8&section=header" width="100%" alt=""/>
 
 ## 🚀 Featured Projects
 
@@ -206,6 +222,8 @@ Zombie survival game with **3D environments, character mechanics, gameplay syste
 </div>
 
 ---
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,20,24&height=8&section=header" width="100%" alt=""/>
 
 ## 📊 GitHub Stats
 
