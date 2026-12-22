@@ -215,7 +215,7 @@ Zombie survival game with **3D environments, character mechanics, gameplay syste
 
 <div align="center">
 
-![Infosys](https://img.shields.io/badge/Frontend%20Web%20Developer-Infosys%20Springboard-007CC3?style=for-the-badge)
+[![AWS Knowledge: Cloud Essentials](https://img.shields.io/badge/AWS%20Knowledge-Cloud%20Essentials%20%7C%20Dec%202026-FF9900?style=for-the-badge)](https://www.credly.com/badges/10c45b99-abaf-4f8d-abe2-a8d5ae128e47/public_url) ![Infosys](https://img.shields.io/badge/Frontend%20Web%20Developer-Infosys%20Springboard-007CC3?style=for-the-badge)
 ![NPTEL](https://img.shields.io/badge/Introduction%20to%20IoT-NPTEL-FF6B35?style=for-the-badge)
 ![Tableau](https://img.shields.io/badge/Tableau%20Essential%20Training-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
 
